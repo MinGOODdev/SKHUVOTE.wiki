@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>DELETE</td>
-<td>/id</td>
+<td>/{id}</td>
 </tr>
 </table>
 
