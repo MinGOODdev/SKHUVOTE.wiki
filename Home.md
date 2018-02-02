@@ -1,1 +1,1 @@
-Welcome to the SKHUVOTE wiki!
+* 유권자 명단 관리 - 엑셀 업로드 미구현
