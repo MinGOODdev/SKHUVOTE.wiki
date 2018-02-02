@@ -122,7 +122,7 @@
 </tr>
 <tr>
 <td>DELETE</td>
-<td>/id</td>
+<td>/{voteId}</td>
 </tr>
 </table>
 
