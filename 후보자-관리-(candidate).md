@@ -2,7 +2,7 @@
 
 ***
 
-## 후보자 목록 조회
+## 후보자 전체 목록 조회
 <table>
 <tr>
 <td>메소드</td>
@@ -29,6 +29,55 @@
         }
     ],
     "msg": "후보자 목록입니다."
+}</code></pre>
+
+***
+
+## 선거별 후보자 목록 조회
+<table>
+<tr>
+<td>메소드</td>
+<td>경로</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/list/{voteId}</td>
+</tr>
+</table>
+
+### 응답 바디
+<pre><code>{
+    "status": "SUCCESS",
+    "data": [
+        {
+            "candidateId": 46,
+            "campName": "기권",
+            "leaderName": null,
+            "leaderDeptName": null,
+            "subLeaderName": null,
+            "subLeaderDeptName": null,
+            "photo": null
+        },
+        {
+            "candidateId": 47,
+            "campName": "test",
+            "leaderName": "leader",
+            "leaderDeptName": "leaderDep",
+            "subLeaderName": "subLeader",
+            "subLeaderDeptName": "subLeaderDep",
+            "photo": "photo"
+        },
+        {
+            "candidateId": 48,
+            "campName": "반대",
+            "leaderName": null,
+            "leaderDeptName": null,
+            "subLeaderName": null,
+            "subLeaderDeptName": null,
+            "photo": null
+        }
+    ],
+    "msg": "해당 선거별 후보자 목록입니다."
 }</code></pre>
 
 ***
