@@ -285,4 +285,4 @@
 </table>
 
 ### 응답 바디
-<pre><code>DB CASCADE 필요 ??</code></pre>
+<pre><code>DB CASCADE 필요</code></pre>
