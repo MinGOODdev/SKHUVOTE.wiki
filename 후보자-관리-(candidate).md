@@ -33,34 +33,6 @@
 
 ***
 
-## 후보자 등록 (GET)
-<table>
-<tr>
-<td>메소드</td>
-<td>경로</td>
-</tr>
-<tr>
-<td>GET</td>
-<td>/create/{voteId}</td>
-</tr>
-</table>
-
-### 응답 바디
-<pre><code>{
-    "status": "SUCCESS",
-    "data": {
-        "campName": null,
-        "leaderName": null,
-        "leaderDepName": null,
-        "subLeaderName": null,
-        "subLeaderDepName": null,
-        "photo": null
-    },
-    "msg": "후보자를 등록하려 합니다,"
-}</code></pre>
-
-***
-
 ## 후보자 등록 (POST)
 <table>
 <tr>
@@ -69,7 +41,7 @@
 </tr>
 <tr>
 <td>POST</td>
-<td>/create/{voteId}</td>
+<td>/{voteId}</td>
 </tr>
 </table>
 
@@ -89,14 +61,26 @@
 ### 응답 바디
 <pre><code>{
     "status": "SUCCESS",
-    "data": {
-        "campName": "test",
-        "leaderName": "leader",
-        "leaderDepName": "leaderDep",
-        "subLeaderName": "subLeader",
-        "subLeaderDepName": "subLeaderDep",
-        "photo": "photo"
-    },
+    "data": [
+        {
+            "candidateId": 29,
+            "campName": "test",
+            "leaderName": "leader",
+            "leaderDeptName": "leaderDep",
+            "subLeaderName": "subLeader",
+            "subLeaderDeptName": "subLeaderDep",
+            "photo": "photo"
+        },
+        {
+            "candidateId": 30,
+            "campName": "기권",
+            "leaderName": null,
+            "leaderDeptName": null,
+            "subLeaderName": null,
+            "subLeaderDeptName": null,
+            "photo": null
+        }
+    ],
     "msg": "후보자를 등록했습니다."
 }</code></pre>
 
