@@ -2,7 +2,7 @@
 
 ***
 
-## 선거 목록 조회
+## 선거 전체 목록 조회
 <table>
 <tr>
 <td>메소드</td>
@@ -46,7 +46,165 @@
                     "photo": "*.jpg"
                 }
             ]
+        },
+        {
+            "voteId": 2,
+            "voteName": "IT학부선거",
+            "allCount": 100,
+            "voteCount": 70,
+            "startTime": 1514764800000,
+            "endTime": 1517389200000,
+            "target": 40,
+            "candidates": [
+                {
+                    "candidateId": 3,
+                    "campName": "선본3",
+                    "leaderName": "IT학부회장1",
+                    "leaderDeptName": "소프",
+                    "subLeaderName": "IT학부부회장1",
+                    "subLeaderDeptName": "소프",
+                    "photo": "*.jpg"
+                },
+                {
+                    "candidateId": 4,
+                    "campName": "선본4",
+                    "leaderName": "IT학부회장2",
+                    "leaderDeptName": "글티",
+                    "subLeaderName": "IT학부부회장1",
+                    "subLeaderDeptName": "글티",
+                    "photo": "*.jpg"
+                }
+            ]
+        },
+        {
+            "voteId": 3,
+            "voteName": "소프트웨어공학전공선거",
+            "allCount": 100,
+            "voteCount": 88,
+            "startTime": 1514764800000,
+            "endTime": 1517389200000,
+            "target": 42,
+            "candidates": [
+                {
+                    "candidateId": 5,
+                    "campName": "선본5",
+                    "leaderName": "소프대표1",
+                    "leaderDeptName": "소프",
+                    "subLeaderName": "소프부대표1",
+                    "subLeaderDeptName": "소프",
+                    "photo": "*.jpg"
+                },
+                {
+                    "candidateId": 6,
+                    "campName": "선본6",
+                    "leaderName": "소프대표2",
+                    "leaderDeptName": "소프",
+                    "subLeaderName": "소프부대표2",
+                    "subLeaderDeptName": "소프",
+                    "photo": "*.jpg"
+                }
+            ]
+        },
+        {
+            "voteId": 15,
+            "voteName": "testVote",
+            "allCount": 0,
+            "voteCount": 0,
+            "startTime": 1517788800000,
+            "endTime": 1518048000000,
+            "target": 30,
+            "candidates": [
+                {
+                    "candidateId": 46,
+                    "campName": "기권",
+                    "leaderName": null,
+                    "leaderDeptName": null,
+                    "subLeaderName": null,
+                    "subLeaderDeptName": null,
+                    "photo": null
+                },
+                {
+                    "candidateId": 47,
+                    "campName": "test",
+                    "leaderName": "leader",
+                    "leaderDeptName": "leaderDep",
+                    "subLeaderName": "subLeader",
+                    "subLeaderDeptName": "subLeaderDep",
+                    "photo": "photo"
+                },
+                {
+                    "candidateId": 48,
+                    "campName": "반대",
+                    "leaderName": null,
+                    "leaderDeptName": null,
+                    "subLeaderName": null,
+                    "subLeaderDeptName": null,
+                    "photo": null
+                }
+            ]
         }
+    ],
+    "msg": "선거 목록입니다."
+}</code></pre>
+
+***
+
+## 선거별 목록 조회
+<table>
+<tr>
+<td>메소드</td>
+<td>경로</td>
+</tr>
+<tr>
+<td>GET</td>
+<td>/list/{voteId}</td>
+</tr>
+</table>
+
+### 응답 바디
+<pre><code>{
+    "status": "SUCCESS",
+    "data": [
+        {
+            "voteId": 15,
+            "voteName": "testVote",
+            "allCount": 0,
+            "voteCount": 0,
+            "startTime": 1517788800000,
+            "endTime": 1518048000000,
+            "target": 30,
+            "candidates": [
+                {
+                    "candidateId": 46,
+                    "campName": "기권",
+                    "leaderName": null,
+                    "leaderDeptName": null,
+                    "subLeaderName": null,
+                    "subLeaderDeptName": null,
+                    "photo": null
+                },
+                {
+                    "candidateId": 47,
+                    "campName": "test",
+                    "leaderName": "leader",
+                    "leaderDeptName": "leaderDep",
+                    "subLeaderName": "subLeader",
+                    "subLeaderDeptName": "subLeaderDep",
+                    "photo": "photo"
+                },
+                {
+                    "candidateId": 48,
+                    "campName": "반대",
+                    "leaderName": null,
+                    "leaderDeptName": null,
+                    "subLeaderName": null,
+                    "subLeaderDeptName": null,
+                    "photo": null
+                }
+            ]
+        }
+    ],
+    "msg": "선거별 정보입니다."
 }</code></pre>
 
 ***
