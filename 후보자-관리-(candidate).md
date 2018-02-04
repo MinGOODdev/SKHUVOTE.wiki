@@ -94,7 +94,7 @@
 </tr>
 <tr>
 <td>DELETE</td>
-<td>/{candidateId}</td>
+<td>/{voteId}/{candidateId}</td>
 </tr>
 </table>
 
