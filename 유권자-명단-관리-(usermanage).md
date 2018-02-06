@@ -95,7 +95,7 @@
         {
             "id": "201432000",
             "name": "하하하",
-            "userType": "2",
+            "userType": "0",
             "tel": "01099999999",
             "confirmCheck": 0,
             "department": {
