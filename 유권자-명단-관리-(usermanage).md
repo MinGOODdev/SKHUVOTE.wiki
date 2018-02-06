@@ -43,7 +43,7 @@
 </tr>
 <tr>
 <td>POST</td>
-<td>/usermanage/upload</td>
+<td>/upload</td>
 </tr>
 </table>
 
