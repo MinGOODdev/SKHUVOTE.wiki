@@ -217,7 +217,7 @@
 </tr>
 <tr>
 <td>GET</td>
-<td>/create</td>
+<td></td>
 </tr>
 </table>
 
@@ -243,7 +243,7 @@
 </tr>
 <tr>
 <td>POST</td>
-<td>/create</td>
+<td></td>
 </tr>
 </table>
 
