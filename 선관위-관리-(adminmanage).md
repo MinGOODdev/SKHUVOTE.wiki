@@ -65,7 +65,7 @@
 </table>
 
 ### 요청 헤더
-<pre><code></code></pre>
+<pre><code>@RequestParam</code></pre>
 
 ### 요청 바디
 <pre><code>{
