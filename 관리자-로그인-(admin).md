@@ -27,15 +27,8 @@
 * 로그인 성공
 <pre><code>{
     "status": "SUCCESS",
-    "data": {
-        "id": "201132000",
-        "name": "선관위원장",
-        "password": "d404559f602eab6fd602ac7680dacbfaadd13630335e951f097af3900e9de176b6db28512f2e000b9d04fba5133e8b1c6e8df59db3a8ab9d60be4b97cc9e81db",
-        "departmentName": "인문융합자율학부",
-        "type": "2",
-        "lastLogin": 1517893822000
-    },
-    "msg": "선관위원장으로 로그인하셨습니다."
+    "data": "JWT",
+    "msg": "선관위원장 로그인 성공."
 }</code></pre>
 
 * 로그인 실패
@@ -49,7 +42,7 @@
 <pre><code>{
     "status": "FAIL",
     "data": null,
-    "msg": "이미 로그인되어있습니다."
+    "msg": "이미 접속중."
 }</code></pre>
 
 ***
@@ -67,9 +60,23 @@
 </table>
 
 ### 요청 헤더
-<pre><code>Content-Type: application/json</code></pre>
+<pre><code>{
+Content-Type: application/json
+Authorization: JWT
+}</code></pre>
 
 ### 응답 바디
 * 로그아웃 성공
-<pre><code></code></pre>
+<pre><code>{
+    "status": "SUCCESS",
+    "data": {
+        "id": "201132000",
+        "name": "선관위원장",
+        "password": "암호화된 비밀번호",
+        "departmentName": "인문융합자율학부",
+        "type": "2",
+        "lastLogin": 1518219114000
+    },
+    "msg": "로그아웃 성공."
+}</code></pre>
 
