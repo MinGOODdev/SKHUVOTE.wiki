@@ -61,8 +61,8 @@
 
 ### 요청 헤더
 <pre><code>{
-Content-Type: application/json
-Authorization: JWT
+   Content-Type: application/json
+   Authorization: JWT
 }</code></pre>
 
 ### 응답 바디
