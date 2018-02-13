@@ -1,5 +1,11 @@
 # 유권자 명단 관리 (/usermanage)
 
+## 공통된 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ***
 
 ## 유권자 목록 조회
@@ -46,9 +52,6 @@
 <td>/upload</td>
 </tr>
 </table>
-
-### 요청 헤더
-<pre><code></code></pre>
 
 ### 요청 바디
 <pre><code>{
