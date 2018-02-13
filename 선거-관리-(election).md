@@ -1,5 +1,11 @@
 # 선거 관리 (/election)
 
+## 공통된 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ***
 
 ## 선거 전체 목록 조회
@@ -13,12 +19,6 @@
 <td>/list</td>
 </tr>
 </table>
-
-### 요청 헤더
-<pre><code>{
-   Content-Type: application/json
-   Authorization: JWT
-}</code></pre>
 
 ### 응답 바디
 <pre><code>{
@@ -167,12 +167,6 @@
 </tr>
 </table>
 
-### 요청 헤더
-<pre><code>{
-   Content-Type: application/json
-   Authorization: JWT
-}</code></pre>
-
 ### 응답 바디
 <pre><code>{
     "status": "SUCCESS",
@@ -259,12 +253,6 @@
 </tr>
 </table>
 
-### 요청 헤더
-<pre><code>{
-   Content-Type: application/json
-   Authorization: JWT
-}</code></pre>
-
 ### 요청 바디
 <pre><code>{
 	"voteName" : "테스트",
@@ -298,12 +286,6 @@
 <td>/{voteId}</td>
 </tr>
 </table>
-
-### 요청 헤더
-<pre><code>{
-   Content-Type: application/json
-   Authorization: JWT
-}</code></pre>
 
 ### 요청 바디
 <pre><code>{
@@ -348,12 +330,6 @@
 <td>/{voteId}</td>
 </tr>
 </table>
-
-### 요청 헤더
-<pre><code>{
-   Content-Type: application/json
-   Authorization: JWT
-}</code></pre>
 
 ### 응답 바디
 <pre><code>DB CASCADE 필요</code></pre>
