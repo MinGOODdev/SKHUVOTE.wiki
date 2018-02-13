@@ -272,6 +272,53 @@
 
 ***
 
+## 선거 수정 (PUT)
+<table>
+<tr>
+<td>메소드</td>
+<td>경로</td>
+</tr>
+<tr>
+<td>PUT</td>
+<td>/{voteId}</td>
+</tr>
+</table>
+
+### 요청 헤더
+<pre><code>Content-Type: application/json</code></pre>
+
+### 요청 바디
+<pre><code>{
+	    "voteId" : 1,
+            "voteName": "총학생회선거하",
+            "startTime" : "2018-02-07T18:00:00",
+            "endTime" : "2018-02-09T19:00:00",
+            "target": 1
+}</code></pre>
+
+### 응답 바디
+* 수정 성공
+<pre><code>{
+    "status": "SUCCESS",
+    "data": {
+        "voteId": 1,
+        "voteName": "총학생회선거하",
+        "startTime": 1518026400000,
+        "endTime": 1518202800000,
+        "target": 1
+    },
+    "msg": "선거 수정 성공."
+}</code></pre>
+
+* 수정 실패
+<pre><code>{
+    "status": "FAIL",
+    "data": null,
+    "msg": "해당 선거 정보가 존재하지 않습니다."
+}</code></pre>
+
+***
+
 ## 선거 삭제 (DELETE)
 <table>
 <tr>
