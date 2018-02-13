@@ -1,5 +1,11 @@
 # 후보자 관리 (/candidate)
 
+## 공통된 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ***
 
 ## 후보자 전체 목록 조회
@@ -93,9 +99,6 @@
 <td>/{voteId}</td>
 </tr>
 </table>
-
-### 요청 헤더
-<pre><code>Content-Type: application/json</code></pre>
 
 ### 요청 바디
 <pre><code>{
