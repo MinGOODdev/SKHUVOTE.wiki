@@ -14,6 +14,12 @@
 </tr>
 </table>
 
+### 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ### 응답 바디
 <pre><code>{
     "status": "SUCCESS",
@@ -161,6 +167,12 @@
 </tr>
 </table>
 
+### 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ### 응답 바디
 <pre><code>{
     "status": "SUCCESS",
@@ -248,7 +260,10 @@
 </table>
 
 ### 요청 헤더
-<pre><code>Content-Type: application/json</code></pre>
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
 
 ### 요청 바디
 <pre><code>{
@@ -285,7 +300,10 @@
 </table>
 
 ### 요청 헤더
-<pre><code>Content-Type: application/json</code></pre>
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
 
 ### 요청 바디
 <pre><code>{
@@ -330,6 +348,12 @@
 <td>/{voteId}</td>
 </tr>
 </table>
+
+### 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
 
 ### 응답 바디
 <pre><code>DB CASCADE 필요</code></pre>
