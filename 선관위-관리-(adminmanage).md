@@ -1,5 +1,11 @@
 # 선관위 명단 관리 (/adminmanage)
 
+## 공통된 요청 헤더
+<pre><code>{
+   Content-Type: application/json
+   Authorization: JWT
+}</code></pre>
+
 ***
 
 ## 선관위 목록 조회
