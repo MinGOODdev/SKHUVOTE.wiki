@@ -215,32 +215,6 @@
 
 ***
 
-## 선거 등록 (GET)
-<table>
-<tr>
-<td>메소드</td>
-<td>경로</td>
-</tr>
-<tr>
-<td>GET</td>
-<td></td>
-</tr>
-</table>
-
-### 응답 바디
-<pre><code>{
-    "status": "SUCCESS",
-    "data": {
-        "voteName": null,
-        "startTime": null,
-        "endTime": null,
-        "target": 0
-    },
-    "msg": "선거를 등록하려 합니다."
-}</code></pre>
-
-***
-
 ## 선거 등록 (POST)
 <table>
 <tr>
