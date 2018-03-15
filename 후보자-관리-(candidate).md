@@ -107,7 +107,6 @@
 	"leaderDepName" : "leaderDep",
 	"subLeaderName" : "subLeader",
 	"subLeaderDepName" : "subLeaderDep",
-	"photo" : "photo"
 }</code></pre>
 
 ### 응답 바디
