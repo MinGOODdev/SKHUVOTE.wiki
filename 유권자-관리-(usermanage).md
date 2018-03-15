@@ -1,6 +1,6 @@
 # 유권자 명단 관리 (/usermanage)
 
-## 공통된 요청 헤더
+## 공통된 요청 헤더 (ExcelUpload 제외)
 <pre><code>{
    Content-Type: application/json
    Authorization: JWT
